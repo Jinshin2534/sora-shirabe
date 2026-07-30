@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>そらしらべ — 大気散乱で空模様を再現する</title>
+    <meta
+      name="description"
+      content="太陽の位置・大気の濁り・雲の状態を与えると、その条件の空を大気散乱の計算で再現します。"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="sky"></canvas>
+
+    <header id="header">
+      <h1>そらしらべ</h1>
+      <p id="readout"></p>
+      <div class="actions">
+        <button type="button" id="play">時刻を流す</button>
+        <button type="button" id="share">URLで共有</button>
+        <button type="button" id="reset">初期値に戻す</button>
+        <button type="button" id="toggle-panel">つまみを隠す</button>
+      </div>
+    </header>
+
+    <aside id="panel">
+      <div id="panel-body"></div>
+      <footer class="note">
+        <p>
+          空の色は解析近似ではなく、レイリー散乱とミー散乱の単散乱を視線に沿って積分して求めています。
+          雲は同じ位相関数でレイマーチしているので、夕方には雲も同じ光で染まります。
+        </p>
+        <p>画面をドラッグで見回す・ホイールで画角。</p>
+      </footer>
+    </aside>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

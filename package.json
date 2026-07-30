@@ -1,0 +1,19 @@
+{
+  "name": "sora-shirabe",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5380 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --port 5380 --strictPort",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "three": "^0.185.0"
+  },
+  "devDependencies": {
+    "vite": "^7.1.5",
+    "vitest": "^3.2.4"
+  }
+}

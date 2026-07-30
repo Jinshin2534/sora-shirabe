@@ -5,6 +5,8 @@
 
 実データ(気象API)は使わない。「なぜそう見えるか」をつまみで確かめるための道具。
 
+公開: https://sora-shirabe.vercel.app (main に push すると自動デプロイ)
+
 ## 動かす
 
 ```bash
